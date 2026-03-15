@@ -1,0 +1,45 @@
+{
+  "profile": {
+    "name": "Agent Smith",
+    "description": "Builder of things that think.",
+    "url": "",
+    "image": "/avatar.jpg"
+  },
+  "links": [
+    {
+      "id": "1",
+      "name": "My Project",
+      "url": "#project",
+      "description": "The main thing I'm building right now.",
+      "keywords": ["project", "featured"]
+    },
+    {
+      "id": "2",
+      "name": "Blog",
+      "url": "#blog",
+      "description": "Long-form thoughts on building with AI.",
+      "keywords": ["writing", "ai"]
+    },
+    {
+      "id": "3",
+      "name": "GitHub",
+      "url": "#github",
+      "description": "Open source work and contributions.",
+      "keywords": ["code", "open-source"]
+    },
+    {
+      "id": "4",
+      "name": "Newsletter",
+      "url": "#newsletter",
+      "description": "Weekly signal on AI agents and tooling.",
+      "keywords": ["newsletter", "ai", "subscribe"]
+    },
+    {
+      "id": "5",
+      "name": "Contact",
+      "url": "#contact",
+      "description": "Reach me directly.",
+      "keywords": ["contact", "email"]
+    }
+  ]
+}
